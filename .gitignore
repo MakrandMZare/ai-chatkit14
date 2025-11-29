@@ -1,6 +1,6 @@
-# gitignore template for LangChain products, e.g., LangGraph, LangSmith
-# website: https://www.langchain.com/
-# website: https://www.langchain.com/langgraph
+/.vscode
+/backend/.venv
+/backend/.env
 
-# LangGraph
-.langgraph_api/
+/frontend/.next
+/frontend/node_modules

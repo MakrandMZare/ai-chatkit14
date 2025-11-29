@@ -1,0 +1,8 @@
+chromadb>=0.6.3
+langchain>=0.3.25
+langchain-chroma>=0.2.3
+langchain-community>=0.3.24
+langchain_ollama>=0.3.3
+langchain_text_splitters>=0.0.1
+fastapi>=0.115.12
+pydantic>=2.0.0
